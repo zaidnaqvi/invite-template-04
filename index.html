@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#152c65"><meta name="description" content="A paper garden, a celebration of the Nikah of Aarif and Sana.">
+<title>The Paper Garden — Aarif &amp; Sana</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="assets/book-cover.webp">
+</head>
+<body class="sealed">
+<div class="book">
+<audio id="music" src="assets/manqabat-59s.m4a" preload="auto" playsinline loop></audio>
+<div class="opening" id="opening">
+  <div class="book-cover" id="bookCover">
+    <div class="cover-inner">
+      <span class="cover-label">A Nikah invitation</span>
+      <span class="cover-divider">✳</span>
+      <h1>You are<br><em>invited</em></h1>
+      <span class="cover-divider">✳</span>
+      <button id="openBook" class="bookmark" type="button"><span>Open the story</span><span aria-hidden="true" class="book-icon">❧</span></button>
+    </div>
+  </div>
+  <div class="back-page" aria-hidden="true"></div>
+</div>
+<main id="invitation" inert aria-hidden="true">
+  <button class="music" id="sound" aria-pressed="false" aria-label="Play background music" type="button"><span class="music-note">♫</span><span id="soundLabel">Sound off</span></button>
+  <section class="opening-page paper" id="hero">
+    <div class="hero-top"><span class="folio">THE PAPER GARDEN</span><span class="small-rule"></span><p class="arabic" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p></div>
+    <div class="hero-copy">
+      <p class="overline">We’re getting married</p>
+      <h1>Aarif</h1><p class="parents">Son of Mrs. Sample &amp; Mr. Sample</p>
+      <div class="and"><span></span><i>&amp;</i><span></span></div>
+      <h2>Sana</h2><p class="parents">Daughter of Mrs. Sample &amp; Mr. Sample</p>
+      <p class="hero-invite">invite you to celebrate their Nikah</p>
+    </div>
+    <div class="hero-art"><img src="assets/paper-garden.webp" alt="Illustrated doves and a blue porcelain garden fountain"></div>
+    <a href="#blessing" class="scroll">Scroll<span aria-hidden="true"></span></a>
+  </section>
+  <section id="blessing" class="verse-page paper">
+    <div class="page-tab">A blessed beginning</div>
+    <div class="verse-body reveal">
+      <span class="ink-star">✺</span>
+      <p class="arabic" lang="ar" dir="rtl">وَخَلَقْنَٰكُمْ أَزْوَٰجًا</p>
+      <h2>“And We created you in pairs.”</h2>
+      <p class="verse-ref">Surah An-Naba · 78:8</p>
+      <div class="long-rule"></div>
+      <p class="arabic smaller" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا</p>
+      <blockquote>“And among His signs is that He created for you spouses from among yourselves, so that you may find tranquility in them.”</blockquote>
+      <p class="verse-ref">Surah Ar-Rum · 30:21</p>
+    </div>
+    <span class="bottom-ink">❦</span>
+  </section>
+  <section class="dedication paper" id="dedication">
+    <div class="dedication-art" aria-hidden="true"></div>
+    <div class="dedication-copy reveal">
+      <p class="overline">A dedication</p>
+      <h2>With gratitude<br>and <em>love.</em></h2>
+      <p>By the grace of Almighty Allah (SWT), and with the blessings of the Holy Ahlul Bayt (A.S.), we invite you to share the joy of our Nikah.</p>
+      <div class="ink-rule"></div>
+      <p class="overline">With the blessings of</p>
+      <h3>Late Grandmother<br><i>&amp; Late Grandfather</i></h3>
+      <p>Your presence and duas would make this blessed occasion complete.</p>
+    </div>
+  </section>
+  <section class="calendar-page" id="date">
+    <div class="reveal">
+      <p class="overline">A day to remember</p><h2>Let the date<br><em>blossom.</em></h2>
+      <p class="date-hint" id="dateHint">Tap the paper flower to unfold the calendar.</p>
+      <div id="calendarStage" class="calendar-stage">
+        <div class="calendar-leaf one"></div><div class="calendar-leaf two"></div><div class="calendar-leaf three"></div><div class="calendar-leaf four"></div>
+        <button class="bloom" id="bloom" aria-label="Unfold the floral calendar" aria-expanded="false" type="button"><span class="bloom-flora" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><b>✳</b></span><span class="bloom-label">Tap to bloom</span></button>
+        <div class="calendar" id="calendar" aria-hidden="true">
+          <div class="calendar-header">FEBRUARY <i>2027</i></div>
+          <div class="calendar-grid" id="calendarGrid" aria-label="February 2027 calendar"></div>
+          <div class="calendar-caption"><b>Saturday, 20 February</b><span>7:00 PM · Nikah</span></div>
+        </div>
+        <div id="pollen" aria-hidden="true"></div>
+      </div>
+      <div id="dateActions" hidden><button class="outline inverse" data-ics="nikah" type="button">Save the date</button></div>
+      <p class="sr-only" id="dateStatus" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="countdown-page paper">
+    <div class="reveal"><p class="overline">The days until our Nikah</p><div class="countdown-grid" aria-label="Countdown" role="timer"><div><b id="days">00</b><span>Days</span></div><div><b id="hours">00</b><span>Hours</span></div><div><b id="minutes">00</b><span>Minutes</span></div><div><b id="seconds">00</b><span>Seconds</span></div></div></div>
+  </section>
+  <section class="programme paper" id="programme">
+    <div class="programme-head reveal"><p class="overline">The wedding programme</p><h2>Two occasions,<br><em>one celebration.</em></h2></div>
+    <div class="tickets">
+      <article class="ticket reveal">
+        <div class="ticket-top"><span class="ticket-day">19</span><span>FEBRUARY<br><b>FRIDAY · 2027</b></span><span class="ticket-motif">✳</span></div>
+        <div class="ticket-bottom"><p class="overline">InshaAllah · 8:00 PM</p><h3>Majlis-e-Imam<br>Hussain (A.S.)</h3><p>Rose Garden Hall, Rajkot</p><div class="ticket-actions"><a class="outline" href="https://www.google.com/maps/search/?api=1&amp;query=Rose+Garden+Hall+Rajkot" target="_blank" rel="noopener">Directions</a><button class="outline" data-ics="majlis" type="button">Add to calendar</button></div></div>
+      </article>
+      <article class="ticket reveal">
+        <div class="ticket-top"><span class="ticket-day">20</span><span>FEBRUARY<br><b>SATURDAY · 2027</b></span><span class="ticket-motif">✺</span></div>
+        <div class="ticket-bottom"><p class="overline">InshaAllah · 7:00 PM</p><h3>Nikah</h3><p>Pearl Banquet, Rajkot</p><div class="ticket-actions"><a class="outline" href="https://www.google.com/maps/search/?api=1&amp;query=Pearl+Banquet+Rajkot" target="_blank" rel="noopener">Directions</a><button class="outline" data-ics="nikah" type="button">Add to calendar</button></div></div>
+      </article>
+    </div>
+  </section>
+  <section class="families paper" id="families">
+    <div class="reveal"><p class="overline">Together with our families</p><h2>Our roots,<br><em>our blessings.</em></h2><div class="family-spread"><div><span class="initial">A</span><p>Groom’s family</p><h3>Mrs. Sample<br>&amp; Mr. Sample</h3></div><div class="family-seam"></div><div><span class="initial">S</span><p>Bride’s family</p><h3>Mrs. Sample<br>&amp; Mr. Sample</h3></div></div><p class="compliment-title">Best compliments from</p><p class="compliments">Late Elder One · Late Elder Two<br>Mr. Uncle One · Mr. Uncle Two<br>Family and relatives</p><p class="arabic" lang="ur" dir="rtl">آپ کی دعاؤں کے طلبگار</p></div>
+  </section>
+  <section class="finale">
+    <div class="finale-illustration"></div>
+    <div class="finale-content reveal">
+      <p class="overline">A little dua for our future</p>
+      <h2>May love<br><em>always grow.</em></h2>
+      <p>Choose a blessing to add to our paper garden.</p>
+      <div class="blessings"><button type="button" data-blessing="May Allah fill your home with love.">Love</button><button type="button" data-blessing="May Allah grant you a life of peace.">Peace</button><button type="button" data-blessing="May Allah bless your union with barakah.">Barakah</button></div>
+      <div id="blessingGarden" class="blessing-garden" aria-hidden="true"></div>
+      <p id="blessingText" class="blessing-text" aria-live="polite">Your duas are our most precious gift.</p>
+      <div class="final-signature">Aarif <i>&amp;</i> Sana</div>
+      <button id="share" class="outline inverse" type="button">Share invitation</button><p class="sr-only" id="shareStatus" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
